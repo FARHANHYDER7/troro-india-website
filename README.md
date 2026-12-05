@@ -67,7 +67,7 @@ Sign-in, depending on where the site is hosted:
 
 ## Pebble and its subdomain
 
-Pebble's page is built at `/pebble/`. To serve it at its own subdomain (for example `pebble.trorointernational.com`):
+Pebble's page is built at `/pebble/`. To serve it at its own subdomain (for example `pebble.troro.in`):
 
 1. Add the subdomain to the same Netlify or Vercel project and point its DNS there.
 2. In `site.config.json` set `"pebble": { "useSubdomain": true, "subdomainUrl": "https://pebble.your-domain/" }`.
@@ -107,7 +107,7 @@ Built in: a real page per section with its own title, description and canonical 
 
 Before launch:
 
-1. Put the real domain in `url` in `site.config.json` and in `site_url` and `display_url` in `public/admin/config.yml`. All canonical links, the sitemap and share images use it.
+1. The domain is `https://www.troro.in` (`url` in `site.config.json`, and `site_url` and `display_url` in `public/admin/config.yml`). All canonical links, the sitemap and share images use it. Point `troro.in` (without www) at the same site so it redirects to `www`.
 2. Add the site in Google Search Console and submit `https://<domain>/sitemap.xml`.
 3. When the studio list is real, set `installersAreSamples` to `false` (in the admin under Site settings). That removes the "samples" note and describes each studio to Google.
 4. Keep publishing blog posts: they are the easiest way to rank for searches like "PPF vs ceramic coating".
@@ -127,7 +127,6 @@ Each clip from the Drive library appears in one place only (watch for short clip
 
 ## Still to confirm with Troro
 
-- The final domain (currently `https://trorointernational.com` in the config).
 - The installer list: the 7 Bengaluru studios are samples.
 - Where form submissions should go (see Forms).
 - Pebble brochure: the yellowness-index figure (left out, the brochure contradicts itself), and the TPU supplier (the brochure shows BASF, but Desmopan and Texin are Covestro names).

@@ -11,8 +11,8 @@ backend:
 local_backend: true
 
 publish_mode: simple
-site_url: https://trorointernational.com
-display_url: https://trorointernational.com
+site_url: https://www.troro.in
+display_url: https://www.troro.in
 logo_url: /assets/brand/troro-mark-silver.png
 
 # Pictures added in the admin are saved here and shown from /assets/blog/...

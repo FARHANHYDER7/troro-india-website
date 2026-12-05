@@ -1,7 +1,7 @@
 {
   "name": "Troro India",
   "legalName": "Troro International",
-  "url": "https://trorointernational.com",
+  "url": "https://www.troro.in",
   "lang": "en-IN",
   "locale": "en_IN",
   "titleSuffix": "Troro India",
@@ -12,7 +12,7 @@
   "pebble": {
     "useSubdomain": false,
     "path": "/pebble/",
-    "subdomainUrl": "https://pebble.trorointernational.com/"
+    "subdomainUrl": "https://pebble.troro.in/"
   },
   "forms": {
     "endpoint": "",
