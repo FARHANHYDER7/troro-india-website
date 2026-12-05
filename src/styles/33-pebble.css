@@ -1,0 +1,93 @@
+/* Pebble: Troro's premium PPF line, in its own green */
+.peb { background: #0e0f0d; }
+
+/* Pebble hero: the logo is a window onto real Troro installs. It pins while you scroll and the camera dives through it. */
+.peb-hero { position: relative; height: 250vh; }
+.peb-pin { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; display: flex; align-items: center; padding: var(--top) var(--gut) 0; background: radial-gradient(48% 58% at 71% 54%, rgba(80,240,10,.13), rgba(80,240,10,0) 72%), #0e0f0d; }
+.peb-stage { position: absolute; z-index: 1; top: calc(50% + var(--top) / 2); right: 6vw; width: min(42vw, calc((100vh - var(--top) - 80px) * .94)); aspect-ratio: .94; margin-top: calc(min(42vw, calc((100vh - var(--top) - 80px) * .94)) / -.94 / 2); transform: translate(var(--tx, 0px), var(--ty, 0px)) rotate(var(--rot, 0deg)) scale(var(--s, 1)); transform-origin: 57.6% 50.0%; will-change: transform; }
+.peb-win { position: absolute; inset: 0; background: #000; -webkit-mask: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'><path d='M94.06 50.11C94.09 51.07 94.10 52.03 94.10 53.00C94.10 53.96 94.09 54.93 94.07 55.91C94.06 56.89 94.03 57.87 94.00 58.87C93.98 59.87 93.95 60.87 93.92 61.90C93.89 62.93 93.87 63.98 93.83 65.05C93.79 66.12 93.76 67.22 93.68 68.32C93.59 69.43 93.51 70.57 93.33 71.68C93.14 72.80 92.93 73.95 92.58 75.03C92.24 76.11 91.81 77.19 91.25 78.18C90.69 79.16 90.01 80.10 89.20 80.91C88.40 81.72 87.46 82.45 86.44 83.05C85.42 83.65 84.26 84.13 83.08 84.50C81.91 84.87 80.63 85.11 79.37 85.28C78.11 85.44 76.79 85.49 75.53 85.50C74.26 85.51 72.99 85.44 71.77 85.35C70.55 85.26 69.35 85.11 68.20 84.96C67.05 84.81 65.95 84.63 64.87 84.45C63.80 84.26 62.77 84.06 61.77 83.84C60.77 83.62 59.80 83.39 58.87 83.14C57.93 82.90 57.03 82.63 56.15 82.36C55.27 82.08 54.43 81.79 53.61 81.50C52.79 81.21 52.00 80.90 51.23 80.60C50.46 80.29 49.72 79.98 48.99 79.67C48.27 79.36 47.57 79.04 46.89 78.72C46.21 78.39 45.55 78.07 44.90 77.73C44.26 77.39 43.64 77.04 43.03 76.69C42.43 76.33 41.84 75.97 41.27 75.60C40.70 75.23 40.14 74.85 39.60 74.48C39.06 74.10 38.54 73.72 38.02 73.35C37.50 72.97 36.99 72.59 36.49 72.22C35.99 71.84 35.50 71.46 35.02 71.08C34.54 70.70 34.06 70.32 33.60 69.92C33.13 69.53 32.68 69.13 32.24 68.72C31.80 68.31 31.37 67.88 30.95 67.45C30.54 67.02 30.13 66.58 29.74 66.14C29.34 65.69 28.96 65.24 28.58 64.78C28.20 64.32 27.83 63.85 27.47 63.38C27.10 62.90 26.74 62.43 26.39 61.94C26.04 61.45 25.70 60.95 25.37 60.44C25.04 59.93 24.72 59.41 24.42 58.88C24.12 58.35 23.83 57.80 23.56 57.25C23.29 56.69 23.03 56.13 22.80 55.55C22.56 54.98 22.34 54.39 22.15 53.79C21.95 53.20 21.77 52.59 21.62 51.98C21.47 51.36 21.34 50.74 21.24 50.11C21.14 49.48 21.06 48.84 21.02 48.20C20.98 47.56 20.96 46.91 20.98 46.27C21.00 45.62 21.06 44.97 21.14 44.33C21.22 43.69 21.34 43.04 21.48 42.41C21.62 41.77 21.79 41.13 21.99 40.51C22.19 39.88 22.41 39.26 22.66 38.64C22.91 38.03 23.19 37.43 23.49 36.83C23.80 36.24 24.13 35.65 24.48 35.08C24.83 34.52 25.21 33.96 25.61 33.41C26.01 32.87 26.44 32.34 26.88 31.82C27.32 31.31 27.78 30.80 28.26 30.31C28.73 29.82 29.22 29.35 29.73 28.88C30.24 28.42 30.76 27.97 31.30 27.53C31.84 27.10 32.39 26.67 32.96 26.27C33.53 25.86 34.11 25.47 34.71 25.10C35.31 24.72 35.92 24.37 36.54 24.02C37.16 23.67 37.79 23.34 38.43 23.01C39.07 22.68 39.72 22.36 40.38 22.04C41.04 21.72 41.70 21.40 42.38 21.09C43.06 20.77 43.76 20.46 44.46 20.15C45.17 19.85 45.90 19.55 46.64 19.27C47.38 18.99 48.14 18.72 48.92 18.47C49.69 18.22 50.48 18.00 51.29 17.78C52.11 17.57 52.93 17.37 53.78 17.18C54.63 16.98 55.49 16.80 56.38 16.61C57.28 16.42 58.19 16.23 59.14 16.03C60.10 15.83 61.08 15.62 62.10 15.42C63.12 15.23 64.18 15.02 65.26 14.86C66.35 14.70 67.48 14.54 68.61 14.47C69.74 14.40 70.90 14.37 72.04 14.43C73.17 14.50 74.32 14.64 75.41 14.88C76.50 15.12 77.58 15.46 78.58 15.88C79.59 16.30 80.55 16.83 81.45 17.42C82.34 18.01 83.17 18.70 83.95 19.42C84.72 20.14 85.43 20.94 86.09 21.76C86.74 22.58 87.34 23.45 87.89 24.33C88.45 25.21 88.95 26.12 89.41 27.05C89.87 27.97 90.29 28.91 90.66 29.86C91.04 30.81 91.37 31.77 91.67 32.73C91.97 33.70 92.22 34.67 92.45 35.64C92.67 36.61 92.86 37.58 93.02 38.55C93.19 39.52 93.32 40.49 93.44 41.46C93.56 42.42 93.66 43.39 93.74 44.35C93.82 45.31 93.89 46.27 93.94 47.23C94.00 48.19 94.03 49.15 94.06 50.11Z'/></svg>") center / 100% 100% no-repeat; mask: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'><path d='M94.06 50.11C94.09 51.07 94.10 52.03 94.10 53.00C94.10 53.96 94.09 54.93 94.07 55.91C94.06 56.89 94.03 57.87 94.00 58.87C93.98 59.87 93.95 60.87 93.92 61.90C93.89 62.93 93.87 63.98 93.83 65.05C93.79 66.12 93.76 67.22 93.68 68.32C93.59 69.43 93.51 70.57 93.33 71.68C93.14 72.80 92.93 73.95 92.58 75.03C92.24 76.11 91.81 77.19 91.25 78.18C90.69 79.16 90.01 80.10 89.20 80.91C88.40 81.72 87.46 82.45 86.44 83.05C85.42 83.65 84.26 84.13 83.08 84.50C81.91 84.87 80.63 85.11 79.37 85.28C78.11 85.44 76.79 85.49 75.53 85.50C74.26 85.51 72.99 85.44 71.77 85.35C70.55 85.26 69.35 85.11 68.20 84.96C67.05 84.81 65.95 84.63 64.87 84.45C63.80 84.26 62.77 84.06 61.77 83.84C60.77 83.62 59.80 83.39 58.87 83.14C57.93 82.90 57.03 82.63 56.15 82.36C55.27 82.08 54.43 81.79 53.61 81.50C52.79 81.21 52.00 80.90 51.23 80.60C50.46 80.29 49.72 79.98 48.99 79.67C48.27 79.36 47.57 79.04 46.89 78.72C46.21 78.39 45.55 78.07 44.90 77.73C44.26 77.39 43.64 77.04 43.03 76.69C42.43 76.33 41.84 75.97 41.27 75.60C40.70 75.23 40.14 74.85 39.60 74.48C39.06 74.10 38.54 73.72 38.02 73.35C37.50 72.97 36.99 72.59 36.49 72.22C35.99 71.84 35.50 71.46 35.02 71.08C34.54 70.70 34.06 70.32 33.60 69.92C33.13 69.53 32.68 69.13 32.24 68.72C31.80 68.31 31.37 67.88 30.95 67.45C30.54 67.02 30.13 66.58 29.74 66.14C29.34 65.69 28.96 65.24 28.58 64.78C28.20 64.32 27.83 63.85 27.47 63.38C27.10 62.90 26.74 62.43 26.39 61.94C26.04 61.45 25.70 60.95 25.37 60.44C25.04 59.93 24.72 59.41 24.42 58.88C24.12 58.35 23.83 57.80 23.56 57.25C23.29 56.69 23.03 56.13 22.80 55.55C22.56 54.98 22.34 54.39 22.15 53.79C21.95 53.20 21.77 52.59 21.62 51.98C21.47 51.36 21.34 50.74 21.24 50.11C21.14 49.48 21.06 48.84 21.02 48.20C20.98 47.56 20.96 46.91 20.98 46.27C21.00 45.62 21.06 44.97 21.14 44.33C21.22 43.69 21.34 43.04 21.48 42.41C21.62 41.77 21.79 41.13 21.99 40.51C22.19 39.88 22.41 39.26 22.66 38.64C22.91 38.03 23.19 37.43 23.49 36.83C23.80 36.24 24.13 35.65 24.48 35.08C24.83 34.52 25.21 33.96 25.61 33.41C26.01 32.87 26.44 32.34 26.88 31.82C27.32 31.31 27.78 30.80 28.26 30.31C28.73 29.82 29.22 29.35 29.73 28.88C30.24 28.42 30.76 27.97 31.30 27.53C31.84 27.10 32.39 26.67 32.96 26.27C33.53 25.86 34.11 25.47 34.71 25.10C35.31 24.72 35.92 24.37 36.54 24.02C37.16 23.67 37.79 23.34 38.43 23.01C39.07 22.68 39.72 22.36 40.38 22.04C41.04 21.72 41.70 21.40 42.38 21.09C43.06 20.77 43.76 20.46 44.46 20.15C45.17 19.85 45.90 19.55 46.64 19.27C47.38 18.99 48.14 18.72 48.92 18.47C49.69 18.22 50.48 18.00 51.29 17.78C52.11 17.57 52.93 17.37 53.78 17.18C54.63 16.98 55.49 16.80 56.38 16.61C57.28 16.42 58.19 16.23 59.14 16.03C60.10 15.83 61.08 15.62 62.10 15.42C63.12 15.23 64.18 15.02 65.26 14.86C66.35 14.70 67.48 14.54 68.61 14.47C69.74 14.40 70.90 14.37 72.04 14.43C73.17 14.50 74.32 14.64 75.41 14.88C76.50 15.12 77.58 15.46 78.58 15.88C79.59 16.30 80.55 16.83 81.45 17.42C82.34 18.01 83.17 18.70 83.95 19.42C84.72 20.14 85.43 20.94 86.09 21.76C86.74 22.58 87.34 23.45 87.89 24.33C88.45 25.21 88.95 26.12 89.41 27.05C89.87 27.97 90.29 28.91 90.66 29.86C91.04 30.81 91.37 31.77 91.67 32.73C91.97 33.70 92.22 34.67 92.45 35.64C92.67 36.61 92.86 37.58 93.02 38.55C93.19 39.52 93.32 40.49 93.44 41.46C93.56 42.42 93.66 43.39 93.74 44.35C93.82 45.31 93.89 46.27 93.94 47.23C94.00 48.19 94.03 49.15 94.06 50.11Z'/></svg>") center / 100% 100% no-repeat; }
+.peb-win video { width: 100%; height: 100%; object-fit: cover; transform: scale(var(--v, 1)); transform-origin: 57.6% 50%; }
+.peb-ring { position: absolute; inset: 0; width: 100%; height: 100%; fill: var(--pg); will-change: transform; transform: translateZ(0); }
+.pe { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; fill: none; stroke: var(--pg); stroke-width: 1.5px; transform: translate(var(--x, 0px), var(--y, 0px)) scale(var(--k, 1)); transform-origin: 57.6% 50.0%; transition: opacity .3s; }
+.pe path { vector-effect: non-scaling-stroke; }
+.pe:nth-child(1) { opacity: .6; } .pe:nth-child(2) { opacity: .34; } .pe:nth-child(3) { opacity: .16; }
+.peb-in { z-index: 2; }
+.peb .lead { color: rgba(255,255,255,.74); }
+.peb-in { position: relative; display: grid; gap: 20px; justify-items: start; max-width: min(700px, 50vw); transform: translateY(var(--ty2, 0px)); opacity: var(--o, 1); }
+.peb-logo { height: clamp(38px, 3.6vw, 54px); width: auto; margin: 14px 0 4px; }
+.peb-hero h1 { font-size: clamp(34px, 4.6vw, 76px); line-height: .96; text-shadow: 0 2px 30px rgba(0,0,0,.5); }
+.peb-hero h1 span { color: var(--pg); }
+.peb-tag { font: 500 15px/1.35 var(--font); font-stretch: 75%; letter-spacing: .06em; text-transform: uppercase; }
+.peb-in .lead { max-width: 44ch; }
+.peb-in .acts { margin-top: 8px; }
+.abtn.peb-btn { background: var(--pg); border-color: var(--pg); color: #0e1209; }
+.abtn.peb-btn:hover { background: #8cff5c; border-color: #8cff5c; }
+.peb-why, .peb-specs { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: clamp(26px, 6vw, 100px); align-items: start; }
+.peb-why, .peb-film, .peb-specs { padding-block: clamp(70px, 9vw, 140px); border-top: 1px solid var(--line); }
+.peb-big { font: 400 clamp(22px, 2.3vw, 34px)/1.25 var(--font); letter-spacing: -.01em; margin-bottom: 22px; max-width: 30ch; }
+.peb-fh { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: clamp(16px, 6vw, 100px); align-items: end; margin-bottom: clamp(36px, 5vw, 70px); }
+.peb-fg { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(30px, 6vw, 100px); align-items: center; }
+.stk { width: 100%; max-width: 500px; height: auto; justify-self: center; overflow: visible; }
+.stk .ly { transform: translateY(var(--c)); transition: transform 1.2s cubic-bezier(.2,.7,.2,1), opacity .3s; }
+.stk .ly[data-l="adh"] { transition-delay: .08s, 0s; }
+.stk .ly[data-l="tpu"] { transition-delay: .16s, 0s; }
+.stk .ly[data-l="top"] { transition-delay: .24s, 0s; }
+.stk.open .ly { transform: none; }
+.stk .guides { opacity: 0; transition: opacity .6s .9s; }
+.stk.open .guides { opacity: 1; }
+.layers { padding: 0; list-style: none; }
+.layers li { display: grid; grid-template-columns: 16px 1fr; gap: 16px; padding: 20px 0; border-bottom: 1px solid var(--line); transition: opacity .3s; }
+.layers li:first-child { border-top: 1px solid var(--line); }
+.layers h3 { font: 500 19px/1.25 var(--font); display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.layers h3 span { font: 500 15px/1.4 var(--font); font-stretch: 75%; letter-spacing: .03em; color: var(--pg); white-space: nowrap; }
+.layers p { font-size: 15px; color: var(--mute); margin-top: 6px; }
+.sw { width: 16px; height: 16px; border-radius: 3px; margin-top: 4px; }
+.sw-top { background: rgba(80,240,10,.5); box-shadow: inset 0 0 0 1px var(--pg); }
+.sw-tpu { background: rgba(255,255,255,.14); box-shadow: inset 0 0 0 1px rgba(255,255,255,.62); }
+.sw-adh { background: radial-gradient(circle, rgba(255,255,255,.55) 0 .9px, transparent 1.3px) 0 0 / 5px 5px, rgba(255,255,255,.06); box-shadow: inset 0 0 0 1px rgba(255,255,255,.42); }
+.sw-paint { background: linear-gradient(135deg, #4a4b4e, #1b1b1c); box-shadow: inset 0 0 0 1px rgba(255,255,255,.16); }
+.peb-fg.hl .ly:not(.on), .peb-fg.hl li:not(.on) { opacity: .28; }
+.peb-sl { display: grid; gap: 20px; justify-items: start; }
+.peb-pages { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; width: 100%; max-width: 500px; margin-top: 6px; }
+.peb-pages button { border-radius: var(--rb); overflow: hidden; background: var(--card); box-shadow: 0 0 0 1px var(--line); transition: box-shadow .2s; }
+.peb-pages button:hover { box-shadow: 0 0 0 1px var(--pg); }
+.peb-pages img { width: 100%; height: auto; aspect-ratio: 520 / 735; object-fit: cover; }
+.peb-spec { width: 100%; border-collapse: separate; border-spacing: 0; border: 1px solid var(--pg); border-radius: var(--r); overflow: hidden; }
+.peb-spec th, .peb-spec td { padding: 15px clamp(14px, 2vw, 24px); text-align: left; vertical-align: top; border-bottom: 1px solid rgba(80,240,10,.22); }
+.peb-spec tr:last-child th, .peb-spec tr:last-child td { border-bottom: 0; }
+.peb-spec th { width: 46%; border-right: 1px solid rgba(80,240,10,.45); font: 500 13px/1.6 var(--font); font-stretch: 75%; letter-spacing: .05em; text-transform: uppercase; color: var(--mute); }
+.peb-spec td { font-size: 16px; line-height: 1.45; }
+.peb-end { padding-block: clamp(80px, 10vw, 160px); border-top: 1px solid var(--line); display: grid; justify-items: center; text-align: center; gap: 22px; background: radial-gradient(60% 90% at 50% 130%, rgba(80,240,10,.14), rgba(80,240,10,0) 70%); }
+.peb-end .peb-mark { height: 40px; width: auto; }
+.peb-end .acts { justify-content: center; }
+.peb-addr { font-style: normal; color: var(--mute); font-size: 14px; line-height: 1.7; margin-top: 16px; }
+.peb-addr .lab { display: block; margin-bottom: 6px; }
+.peb-addr a:hover { color: #fff; }
+@media (max-width: 860px) {
+  .peb-why, .peb-fh, .peb-fg, .peb-specs { grid-template-columns: 1fr; }
+  .stk { max-width: 380px; }
+}
+@media (max-width: 760px) {
+  /* Phones: the ring sits behind the top of the screen and the copy rises out of a fade at the bottom, so both share one screen. */
+  .peb-hero { height: 210vh; height: 210svh; }
+  .peb-pin { flex-direction: column; justify-content: flex-end; align-items: stretch; padding: var(--top) var(--gut) max(26px, env(safe-area-inset-bottom)); background: radial-gradient(90% 46% at 58% 30%, rgba(80,240,10,.16), rgba(80,240,10,0) 72%), #0e0f0d; }
+  .peb-pin::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 64%; z-index: 1; pointer-events: none; background: linear-gradient(0deg, #0e0f0d 44%, rgba(14,15,13,.82) 70%, rgba(14,15,13,0)); opacity: var(--fo, 1); }
+  .peb-stage { top: calc(var(--top) + 1.5svh); right: auto; left: 50%; width: min(88vw, 50svh * .94); margin-top: 0; margin-left: calc(min(88vw, 50svh * .94) / -2); }
+  .peb-in { max-width: none; gap: 12px; }
+  .peb-hero .crumb { display: none; }
+  .peb-logo { height: 30px; margin: 0; }
+  .peb-hero h1 { font-size: clamp(30px, 9.4vw, 44px); }
+  .peb-tag { font-size: 13px; }
+  .peb-in .lead { font-size: 15px; line-height: 1.5; }
+  .peb-in .acts { margin-top: 4px; flex-wrap: nowrap; }
+  .peb-in .acts .abtn { white-space: nowrap; padding-inline: 16px; }
+  .peb-pages { gap: 6px; }
+}
+@media (max-width: 760px) and (max-height: 720px) {
+  .peb-stage { width: min(80vw, 42svh * .94); margin-left: calc(min(80vw, 42svh * .94) / -2); }
+  .peb-in .lead { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .peb-hero { height: auto; }
+  .peb-pin { position: relative; }
+}

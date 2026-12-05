@@ -1,0 +1,101 @@
+# Decap CMS settings for the Troro India admin at /admin/
+# Docs: https://decapcms.org/docs/configuration-options/
+#
+# Sign-in ("backend"):
+#   On Netlify:  keep "git-gateway" and turn on Identity and Git Gateway in the Netlify dashboard (see README).
+#   Elsewhere:   switch to the "github" backend with an OAuth app (see README).
+#   On your own computer: run `npx decap-server` next to `npm run dev`; local_backend saves straight to your files.
+backend:
+  name: git-gateway
+  branch: main
+local_backend: true
+
+publish_mode: simple
+site_url: https://trorointernational.com
+display_url: https://trorointernational.com
+logo_url: /assets/brand/troro-mark-silver.png
+
+# Pictures added in the admin are saved here and shown from /assets/blog/...
+media_folder: public/assets/blog
+public_folder: /assets/blog
+
+collections:
+  - name: blog
+    label: Blog posts
+    label_singular: Blog post
+    description: Posts appear at /blog/. Untick "Hide from the site" to publish; delete a post to remove it.
+    folder: content/blog
+    create: true
+    delete: true
+    slug: "{{slug}}"
+    summary: "{{title}}  ({{date}})"
+    sortable_fields: [date, title]
+    view_filters:
+      - { label: Hidden drafts, field: draft, pattern: true }
+    fields:
+      - { label: Title, name: title, widget: string }
+      - { label: "Short description (shown on Google and in the blog list, about 150 characters)", name: description, widget: text }
+      - { label: Publish date, name: date, widget: datetime, format: "YYYY-MM-DD", date_format: "D MMM YYYY", time_format: false }
+      - { label: "Cover picture (wide, at least 1200 px)", name: cover, widget: image, required: false }
+      - { label: Describe the cover picture (for people using screen readers), name: coverAlt, widget: string, required: false }
+      - { label: Tags, name: tags, widget: list, required: false, hint: "For example PPF, Window film, Care" }
+      - { label: Hide from the site, name: draft, widget: boolean, default: false, required: false }
+      - { label: Post, name: body, widget: markdown, buttons: [bold, italic, link, heading-two, heading-three, quote, bulleted-list, numbered-list], editor_components: [image] }
+
+  - name: installers
+    label: Installers
+    description: Studios shown on Find an installer at /installers/.
+    files:
+      - label: Authorised studios
+        name: studios
+        file: data/installers.json
+        fields:
+          - label: Studios
+            name: studios
+            widget: list
+            summary: "{{fields.name}}, {{fields.city}}"
+            add_to_top: true
+            fields:
+              - { label: "Short ID (lowercase, no spaces, never change it once live)", name: id, widget: string }
+              - { label: Business name, name: name, widget: string }
+              - { label: Full address, name: address, widget: text }
+              - { label: City, name: city, widget: string }
+              - { label: "Latitude (in Google Maps, right-click the studio's pin and copy the first number)", name: lat, widget: number, value_type: float }
+              - { label: "Longitude (the second number)", name: lng, widget: number, value_type: float }
+              - { label: Phone, name: phone, widget: string }
+              - { label: Opening hours, name: hours, widget: string, default: "Mon to Sat, 10:00 to 19:00" }
+              - { label: Films fitted, name: products, widget: select, multiple: true, options: ["Paint protection film", "Colour PPF", "Window film", "Bike PPF"] }
+              - { label: Show on the site, name: active, widget: boolean, default: true }
+
+  - name: settings
+    label: Site settings
+    files:
+      - label: Announcement, contact and warranty links
+        name: settings
+        file: data/settings.json
+        fields:
+          - label: Announcement bar
+            name: announcement
+            widget: object
+            fields:
+              - { label: Show the bar, name: show, widget: boolean }
+              - { label: Text on computers, name: text, widget: string }
+              - { label: Shorter text on phones, name: short, widget: string }
+          - label: Contact
+            name: contact
+            widget: object
+            fields:
+              - { label: Email, name: email, widget: string }
+              - { label: Phone, name: phone, widget: string }
+              - { label: "WhatsApp number (country code and number, digits only, like 919742021915)", name: whatsapp, widget: string }
+              - { label: Street address, name: address, widget: string }
+              - { label: City, name: city, widget: string }
+              - { label: State, name: region, widget: string }
+              - { label: PIN code, name: postalCode, widget: string }
+          - label: Warranty registration forms
+            name: warrantyForms
+            widget: object
+            fields:
+              - { label: PPF warranty form link, name: ppf, widget: string }
+              - { label: Window film warranty form link, name: window, widget: string }
+          - { label: "The installer list is still sample data (shows a note in the footer, hides studios from Google)", name: installersAreSamples, widget: boolean }

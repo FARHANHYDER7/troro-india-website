@@ -1,0 +1,11 @@
+{
+  "studios": [
+    { "id": "apex", "name": "Apex Auto Studio", "address": "12, 100 Feet Rd, HAL 2nd Stage, Indiranagar, Bengaluru 560038", "city": "Bengaluru", "lat": 12.9711, "lng": 77.6408, "phone": "+91 90000 11201", "hours": "Mon to Sat, 10:00 to 19:30", "products": ["Paint protection film", "Colour PPF", "Window film"], "active": true },
+    { "id": "gloss", "name": "GlossLab Detailing", "address": "5th Block, 80 Feet Rd, Koramangala, Bengaluru 560095", "city": "Bengaluru", "lat": 12.9345, "lng": 77.619, "phone": "+91 90000 11202", "hours": "Daily, 09:30 to 20:00", "products": ["Paint protection film", "Colour PPF", "Bike PPF"], "active": true },
+    { "id": "north", "name": "Northline Car Care", "address": "Bellary Rd, near Esteem Mall, Hebbal, Bengaluru 560024", "city": "Bengaluru", "lat": 13.041, "lng": 77.5935, "phone": "+91 90000 11203", "hours": "Mon to Sat, 10:00 to 19:00", "products": ["Paint protection film", "Window film"], "active": true },
+    { "id": "shield", "name": "Shield & Shine", "address": "ITPL Main Rd, Whitefield, Bengaluru 560066", "city": "Bengaluru", "lat": 12.986, "lng": 77.731, "phone": "+91 90000 11204", "hours": "Tue to Sun, 10:00 to 20:00", "products": ["Paint protection film", "Colour PPF", "Window film"], "active": true },
+    { "id": "urban", "name": "Urban Wrap Co.", "address": "24th Main, JP Nagar 2nd Phase, Bengaluru 560078", "city": "Bengaluru", "lat": 12.9105, "lng": 77.588, "phone": "+91 90000 11205", "hours": "Mon to Sat, 10:30 to 19:30", "products": ["Paint protection film", "Window film", "Bike PPF"], "active": true },
+    { "id": "ten", "name": "Studio Ten Automotive", "address": "Residency Rd, off MG Road, Bengaluru 560025", "city": "Bengaluru", "lat": 12.969, "lng": 77.605, "phone": "+91 90000 11206", "hours": "Mon to Sat, 10:00 to 19:00", "products": ["Paint protection film"], "active": true },
+    { "id": "ecity", "name": "Velocity Film Works", "address": "Hosur Rd, Phase 1, Electronic City, Bengaluru 560100", "city": "Bengaluru", "lat": 12.849, "lng": 77.664, "phone": "+91 90000 11207", "hours": "Mon to Sat, 09:30 to 19:00", "products": ["Paint protection film", "Colour PPF", "Window film"], "active": true }
+  ]
+}

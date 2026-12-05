@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Troro India admin</title>
+<link rel="icon" href="/favicon.png" type="image/png">
+<!-- Netlify Identity handles sign-in when the site runs on Netlify (backend: git-gateway in config.yml). -->
+<script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+</head>
+<body>
+<!-- Decap CMS: edits blog posts, installer studios and site settings, and saves them as commits to the GitHub repo.
+     The site rebuilds after each save. Settings are in config.yml next to this file. -->
+<script src="https://unpkg.com/decap-cms@3.19.0/dist/decap-cms.js"></script>
+<script>
+  CMS.registerPreviewStyle('/css/site.css');
+  CMS.registerPreviewStyle('https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..700&display=swap');
+  // Blog preview: shows the post the way the site does.
+  CMS.registerPreviewTemplate('blog', createClass({
+    render() {
+      const e = this.props.entry, body = this.props.widgetFor('body');
+      return h('article', { className: 'post', style: { paddingTop: '40px', background: '#161617', color: '#fff', minHeight: '100vh' } },
+        h('header', { className: 'post-head' }, h('p', { className: 'bmeta' }, e.getIn(['data', 'date']) ? String(e.getIn(['data', 'date'])).slice(0, 10) : ''), h('h1', { className: 'disp' }, e.getIn(['data', 'title'])), h('p', { className: 'lead' }, e.getIn(['data', 'description']))),
+        e.getIn(['data', 'cover']) ? h('figure', { className: 'post-cover' }, h('img', { src: this.props.getAsset(e.getIn(['data', 'cover'])).toString() })) : null,
+        h('div', { className: 'prose' }, body));
+    },
+  }));
+</script>
+</body>
+</html>

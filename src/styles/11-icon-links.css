@@ -1,0 +1,10 @@
+/* Icon links: maps, socials, call */
+.soc { display: flex; flex-wrap: wrap; gap: 8px; }
+.soc a { width: 44px; height: 44px; display: grid; place-items: center; border-radius: var(--rb); background: rgba(255,255,255,.12); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); color: #fff; transition: background .2s, color .2s; }
+.soc a:hover { background: #fff; color: var(--bg); }
+.soc svg { width: 19px; height: 19px; }
+.soc b { font: 700 14px/1 var(--font); letter-spacing: -.03em; }
+.ft .soc, .mnav .soc { gap: 6px; }
+.ft .soc a, .mnav .soc a { width: 42px; height: 42px; background: var(--card2); border: 1px solid var(--line); -webkit-backdrop-filter: none; backdrop-filter: none; }
+.ft .soc a:hover, .mnav .soc a:hover { background: #fff; border-color: #fff; }
+.ft .soc { margin-top: 30px; max-width: 460px; }

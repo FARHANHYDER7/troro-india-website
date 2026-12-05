@@ -1,0 +1,17 @@
+{
+  "specs": [
+    ["Top coat thickness", "18 µm"],
+    ["TPU thickness", "190 µm"],
+    ["Adhesive thickness", "20–35 µm"],
+    ["Gloss at 60°", "90–95 GU"],
+    ["Water contact angle", "100°–110°"],
+    ["Elongation at break", "At least 300%"],
+    ["Self-healing", "Heat activated"],
+    ["Chemical resistance", "Automotive chemicals and contaminants"],
+    ["UV resistance", "Validated by accelerated weathering"],
+    ["TPU", "German TPU (Desmopan and Texin)"],
+    ["Adhesive technology", "USA PSA technology, Henkel"]
+  ],
+  "brochure": { "pdf": "/assets/docs/pebble-brochure.pdf", "sizeLabel": "9 MB", "pages": 4 },
+  "marketedBy": { "name": "Troro International", "address": "#104, 17th C Main Road, 5th Block, Koramangala, Bengaluru 560095", "phone": "+91 96060 84313" }
+}

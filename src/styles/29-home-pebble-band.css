@@ -1,0 +1,14 @@
+/* Home: the Pebble band, a quiet pointer to Troro's premium-for-less film */
+.pband { padding-top: clamp(30px, 4vw, 60px); }
+.pband-in { position: relative; display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: clamp(20px, 4vw, 60px); padding: clamp(24px, 3.4vw, 48px) clamp(22px, 3.4vw, 52px); border-radius: var(--r); border: 1px solid rgba(80,240,10,.28); background: radial-gradient(60% 140% at 0% 50%, rgba(80,240,10,.14), rgba(80,240,10,0) 70%), #0e0f0d; overflow: hidden; transition: border-color .3s; }
+.pband-in:hover { border-color: var(--pg); }
+.pband-ring { width: clamp(84px, 9vw, 130px); height: auto; aspect-ratio: .94; fill: var(--pg); transition: transform .6s cubic-bezier(.2,.7,.2,1); }
+.pband-in:hover .pband-ring { transform: rotate(-8deg) scale(1.04); }
+.pband-t img { height: 26px; width: auto; margin-bottom: 14px; }
+.pband-t h2 { font: 600 clamp(22px, 2.4vw, 36px)/1.05 var(--font); font-stretch: 125%; text-transform: uppercase; }
+.pband-t p { color: var(--mute); margin-top: 10px; max-width: 52ch; }
+@media (max-width: 760px) {
+  .pband-in { grid-template-columns: 1fr; gap: 18px; padding-top: 26px; }
+  .pband-ring { position: absolute; right: -18px; top: -18px; width: 110px; opacity: .85; }
+  .pband-t { padding-right: 70px; }
+}

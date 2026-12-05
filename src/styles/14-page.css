@@ -1,0 +1,8 @@
+/* Inner pages */
+.page { padding: calc(var(--top) + clamp(36px, 5vw, 80px)) var(--gut) clamp(60px, 8vw, 120px); min-height: 70vh; }
+.ph { display: grid; gap: 16px; padding-bottom: clamp(28px, 4vw, 52px); border-bottom: 1px solid var(--line); margin-bottom: clamp(28px, 4vw, 52px); }
+.crumb { font: 500 13px/1 var(--font); font-stretch: 75%; letter-spacing: .05em; text-transform: uppercase; color: var(--dim); }
+.crumb a:hover { color: #fff; }
+.ph h1 { font-size: clamp(30px, 5.4vw, 78px); }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(16px, 2.4vw, 36px); align-items: start; }
+@media (max-width: 860px) { .two { grid-template-columns: 1fr; } }

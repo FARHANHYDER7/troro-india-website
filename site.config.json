@@ -1,0 +1,32 @@
+{
+  "name": "Troro India",
+  "legalName": "Troro International",
+  "url": "https://trorointernational.com",
+  "lang": "en-IN",
+  "locale": "en_IN",
+  "titleSuffix": "Troro India",
+  "defaultTitle": "Troro India | Paint protection film and window film",
+  "defaultDescription": "Self-healing paint protection film and heat-rejecting window film from Troro, fitted by authorised studios across India. Find an installer or get a quote.",
+  "ogImage": "/assets/og/troro-india.jpg",
+  "themeColor": "#161617",
+  "pebble": {
+    "useSubdomain": false,
+    "path": "/pebble/",
+    "subdomainUrl": "https://pebble.trorointernational.com/"
+  },
+  "forms": {
+    "endpoint": "",
+    "note": "Leave endpoint empty to keep the forms in preview mode. Set it to \"netlify\" to use Netlify Forms, or to your CRM's URL to POST each form there as JSON."
+  },
+  "socials": [
+    { "icon": "map", "label": "Troro on Google Maps", "url": "https://maps.app.goo.gl/xtn7YYL8DX5CyEK6A" },
+    { "icon": "ig", "label": "Troro India on Instagram", "url": "https://www.instagram.com/troro_india/" },
+    { "icon": "yt", "label": "Troro on YouTube", "url": "https://youtube.com/@troro.i" },
+    { "icon": "star", "label": "Review Troro on Google", "url": "https://g.page/r/CbwUxCOkvpeVEBM/review" },
+    { "icon": "fb", "label": "Troro on Facebook", "url": "https://www.facebook.com/profile.php?id=61558332465431" },
+    { "icon": "wa", "label": "WhatsApp Troro", "url": "https://wa.me/919742021915" },
+    { "icon": "call", "label": "Call Troro on +91 97420 21915", "url": "tel:+919742021915" },
+    { "icon": "jd", "label": "Troro on Justdial", "url": "https://jsdl.in/DT-15CBDF95NR8" },
+    { "icon": "web", "label": "Troro International website", "url": "https://trorointernational.com" }
+  ]
+}

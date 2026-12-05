@@ -1,0 +1,29 @@
+/* Scroll scene */
+.scene { position: relative; height: 340vh; }
+.scene-pin { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; --t: 0; --g: 0; --q: 0; }
+.scene-title { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; padding: 0 var(--gut); font: 500 clamp(26px, 3.1vw, 46px)/1.14 var(--font); letter-spacing: -.01em; opacity: calc(1 - var(--g) * 1.6); }
+.scene-title p { max-width: 20ch; }
+.scene-title span { opacity: .2; transition: opacity .4s; }
+.scene-title span.on { opacity: 1; }
+.scene-media { position: absolute; left: 50%; top: calc(50% + (1 - var(--g)) * 62%); width: calc(34% + 66% * var(--g)); height: calc(48% + 52% * var(--g)); transform: translate(-50%, -50%); border-radius: calc(6px * (1 - var(--g))); overflow: hidden; background: var(--card); }
+.scene-media video { width: 100%; height: 100%; object-fit: cover; }
+.scene-panel { position: absolute; left: 50%; bottom: clamp(18px, 5vh, 56px); width: min(1120px, calc(100% - 2 * var(--gut))); transform: translate(-50%, calc((1 - var(--q)) * 70px)); opacity: var(--q); display: grid; grid-template-columns: 1.05fr 1fr; gap: 14px; padding: 14px; border-radius: var(--r); background: var(--glass); -webkit-backdrop-filter: blur(40px); backdrop-filter: blur(40px); pointer-events: none; }
+.scene-panel.live { pointer-events: auto; }
+.scene-panel .txt { padding: clamp(14px, 2vw, 30px); display: flex; flex-direction: column; justify-content: space-between; gap: 24px; }
+.scene-panel h2 { font: 500 clamp(24px, 2.2vw, 34px)/1.1 var(--font); letter-spacing: -.01em; }
+.scene-panel p { margin-top: 14px; color: rgba(255,255,255,.82); font-size: 15px; max-width: 46ch; }
+.scene-panel .img { border-radius: var(--rb); overflow: hidden; height: clamp(200px, 36vh, 340px); background: #0e0e0e; }
+.scene-panel .img img { width: 100%; height: 100%; object-fit: cover; }
+@media (max-width: 760px) {
+  .scene { height: 280vh; }
+  .scene-panel { grid-template-columns: 1fr; }
+  .scene-panel .img { min-height: 0; height: 150px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .scene { height: auto; }
+  .scene-pin { position: relative; height: auto; display: grid; gap: 14px; padding: 60px var(--gut); --g: 1; --q: 1; }
+  .scene-title { position: static; opacity: 1; }
+  .scene-title span { opacity: 1; }
+  .scene-media { position: relative; left: auto; top: auto; transform: none; width: 100%; height: 60vh; border-radius: var(--r); }
+  .scene-panel { position: relative; left: auto; bottom: auto; transform: none; width: 100%; opacity: 1; pointer-events: auto; }
+}

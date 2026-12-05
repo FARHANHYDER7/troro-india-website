@@ -1,0 +1,22 @@
+/* Overlay */
+.ov { position: fixed; inset: 0; z-index: 90; background: rgba(8,8,8,.86); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); display: grid; place-items: center; padding: 20px; overflow: auto; }
+.player { width: min(440px, 100%); display: grid; gap: 12px; }
+.player.wide { width: min(1100px, 100%); }  
+.player video { width: 100%; max-height: 78vh; background: #000; border-radius: var(--r); }
+.pbar { display: flex; justify-content: space-between; align-items: flex-end; gap: 14px; }
+.pbar b { display: block; font: 500 20px/1.15 var(--font); }
+.pbar span { font: 500 12px/1.4 var(--font); font-stretch: 75%; letter-spacing: .05em; text-transform: uppercase; color: var(--mute); }
+.sheet { width: min(540px, 100%); background: var(--card2); padding: 28px; display: grid; gap: 20px; border-radius: var(--r); max-height: 92vh; overflow: auto; }
+.sheet .xbtn { justify-self: end; }
+.sheet h2 { font: 600 26px/1.05 var(--font); font-stretch: 125%; text-transform: uppercase; }
+.bview { width: min(100%, calc((100vh - 130px) * .7072)); display: grid; gap: 12px; }
+.bv-img { position: relative; }
+.bv-img img { width: 100%; height: auto; border-radius: var(--r); background: #1b1c1a; }
+.bv-nav { position: absolute; top: 50%; width: 44px; height: 44px; margin-top: -22px; display: grid; place-items: center; border-radius: var(--rb); background: rgba(0,0,0,.6); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); transition: background .2s, color .2s; }
+.bv-nav:hover { background: #fff; color: var(--bg); }
+.bv-nav svg { width: 14px; height: 14px; }
+.bv-nav.prev { left: 10px; } .bv-nav.prev svg { transform: rotate(180deg); }
+.bv-nav.next { right: 10px; }
+.bview .pbar .acts { gap: 8px; flex-wrap: nowrap; }
+.toast { position: fixed; left: 50%; bottom: 24px; z-index: 110; transform: translate(-50%, 20px); opacity: 0; background: #fff; color: var(--bg); font: 500 13px/1 var(--font); font-stretch: 75%; letter-spacing: .05em; text-transform: uppercase; padding: 13px 16px; border-radius: var(--rb); transition: opacity .3s, transform .3s; pointer-events: none; }
+.toast.show { opacity: 1; transform: translate(-50%, 0); }

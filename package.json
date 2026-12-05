@@ -1,0 +1,14 @@
+{
+  "name": "troro-india-website",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Troro India website: paint protection film and window film. Static site, built with a small Node script.",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node build.mjs --dev 8080",
+    "cms": "npx decap-server",
+    "optimize-media": "sh tools/optimize-media.sh"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "announcement": {
+    "show": true,
+    "text": "Warranty registration now online  •  Authorised studios across India  •  10-year warranty on AX10",
+    "short": "Warranty registration now online"
+  },
+  "contact": {
+    "email": "info@trorointernational.com",
+    "phone": "+91 97420 21915",
+    "whatsapp": "919742021915",
+    "address": "#104, 17th C Main Road, 5th Block, Koramangala",
+    "city": "Bengaluru",
+    "region": "Karnataka",
+    "postalCode": "560095"
+  },
+  "warrantyForms": {
+    "ppf": "https://forms.gle/bpuPBHA3ye6ycrmDA",
+    "window": "https://forms.gle/jDfbJRL7vTZf53nr6"
+  },
+  "installersAreSamples": true
+}

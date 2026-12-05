@@ -1,0 +1,17 @@
+/* Design tokens: colours, type, spacing, sizes. Change the look of the whole site here. */
+:root {
+  --bg: #161617; --bg0: #0f0f10; --bg2: #1d1d1e; --card: #2a2a2a; --card2: #222223;
+  --ink: #fff; --mute: rgba(255,255,255,.72); --dim: rgba(255,255,255,.5);
+  --line: rgba(255,255,255,.1); --line2: rgba(255,255,255,.2);
+  --hot: #ffffff; --on-hot: #161617;
+  --font: 'Archivo', system-ui, -apple-system, sans-serif;
+  --mono: var(--font); --disp: var(--font);
+  --gut: clamp(16px, 2.6vw, 38px);
+  --r: 6px; --rb: 4px;
+  --barh: 36px; --hdrh: 68px; --top: calc(var(--barh) + var(--hdrh));
+  --glass: rgba(69,69,69,.4);
+  --pg: #50f00a;
+  --cut: inset(0 round 6px);
+  color-scheme: dark;
+}
+html.bar-off { --barh: 0px; }

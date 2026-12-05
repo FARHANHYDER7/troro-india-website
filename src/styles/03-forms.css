@@ -1,0 +1,21 @@
+/* Forms */
+.form { display: grid; gap: 18px; }
+.f { display: grid; gap: 8px; font: 500 12px/1.3 var(--font); font-stretch: 75%; letter-spacing: .05em; text-transform: uppercase; color: var(--dim); }
+.f input, .f select, .f textarea { font: 400 16px/1.4 var(--font); letter-spacing: 0; text-transform: none; color: #fff; background: var(--card2); border: 1px solid var(--line); border-radius: var(--rb); padding: 12px 14px; outline: 0; width: 100%; transition: border-color .2s; }
+.f select { appearance: none; -webkit-appearance: none; padding-right: 36px; background: var(--card2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%23ffffff' stroke-width='1.4'/%3E%3C/svg%3E") right 14px center / 10px no-repeat; }
+.f select option { background: var(--card2); color: #fff; }
+.f input:focus, .f select:focus, .f textarea:focus { border-color: rgba(255,255,255,.6); }
+.f input::placeholder, .f textarea::placeholder { color: rgba(255,255,255,.3); }
+.f textarea { resize: vertical; min-height: 90px; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.fieldset { display: grid; gap: 10px; }
+.err { color: #ff8a80; font-size: 14px; }
+.err:empty { display: none; }
+.done { display: grid; gap: 16px; justify-items: start; }
+.tick { width: 44px; height: 44px; display: grid; place-items: center; background: #fff; color: var(--bg); font-size: 20px; border-radius: var(--rb); }
+.chk { display: flex; align-items: center; gap: 10px; font-size: 14px; color: var(--mute); }
+.chk input { accent-color: #fff; width: 18px; height: 18px; }
+.panel { background: var(--card2); padding: clamp(22px, 2.6vw, 38px); border-radius: var(--r); }
+@media (max-width: 760px) {
+  .grid2 { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,19 @@
+/* Films page */
+.fnav { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: clamp(10px, 2vw, 26px); }
+.film { display: grid; grid-template-columns: clamp(200px, 24vw, 340px) 1fr; gap: clamp(24px, 4.5vw, 80px); padding: clamp(30px, 4vw, 60px) 0; border-bottom: 1px solid var(--line); scroll-margin-top: calc(var(--top) + 16px); }
+.fm { position: relative; aspect-ratio: 4 / 5; background: var(--card); border-radius: var(--r); overflow: hidden; align-self: start; }
+.fm video { width: 100%; height: 100%; object-fit: cover; }
+.fm .tag { position: absolute; left: 10px; top: 10px; font: 500 12px/1 var(--font); font-stretch: 75%; letter-spacing: .05em; text-transform: uppercase; background: rgba(0,0,0,.55); padding: 6px 8px; border-radius: var(--rb); }
+.fi { display: grid; gap: 22px; align-content: start; }
+.fi .grp { font: 500 13px/1.35 var(--font); font-stretch: 75%; letter-spacing: .05em; text-transform: uppercase; color: var(--mute); }
+.fi h2 { font-size: clamp(28px, 3.8vw, 54px); margin-top: 10px; }
+.fi > div > p { margin-top: 14px; color: var(--mute); max-width: 58ch; }
+.spec { width: 100%; max-width: 680px; border-collapse: collapse; }
+.spec th, .spec td { padding: 11px 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.spec tr:first-child th, .spec tr:first-child td { border-top: 1px solid var(--line); }
+.spec th { font: 500 13px/1.5 var(--font); font-stretch: 75%; letter-spacing: .05em; text-transform: uppercase; color: var(--dim); width: 46%; padding-right: 16px; }
+.spec td { font-size: 15px; }
+@media (max-width: 760px) {
+  .film { grid-template-columns: 1fr; }
+  .fm { max-width: 320px; }
+}

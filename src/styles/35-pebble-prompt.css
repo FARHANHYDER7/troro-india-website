@@ -1,0 +1,18 @@
+/* Pebble prompt: slides in once you scroll, on every page except Pebble's own and the installer map */
+.pp { position: fixed; z-index: 70; left: 16px; bottom: 16px; width: min(390px, calc(100% - 32px)); transform: translateY(calc(100% + 40px)); transition: transform .55s cubic-bezier(.2,.7,.2,1); }
+.pp.show { transform: none; }
+.pp-link { display: grid; grid-template-columns: 46px 1fr; column-gap: 14px; row-gap: 6px; align-items: center; padding: 14px 50px 14px 14px; border-radius: var(--r); background: rgba(14,15,13,.94); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px); border: 1px solid rgba(80,240,10,.35); box-shadow: 0 18px 50px rgba(0,0,0,.5); transition: border-color .2s; }
+.pp-link:hover { border-color: var(--pg); }
+.pp-ring { grid-row: span 2; width: 46px; height: auto; aspect-ratio: .94; fill: var(--pg); }
+.pp-t b { display: block; font: 600 15px/1.2 var(--font); font-stretch: 112%; text-transform: uppercase; }
+.pp-t span { display: block; font-size: 13px; line-height: 1.4; color: var(--mute); margin-top: 3px; }
+.pp-go { font: 500 13px/1 var(--font); font-stretch: 75%; letter-spacing: .05em; text-transform: uppercase; color: var(--pg); }
+.pp-x { position: absolute; top: 8px; right: 8px; width: 34px; height: 34px; display: grid; place-items: center; border-radius: var(--rb); color: var(--mute); }
+.pp-x:hover { color: #fff; background: rgba(255,255,255,.08); }
+.pp-x svg { width: 11px; height: 11px; }
+@media (max-width: 760px) {
+  .pp { left: 10px; right: 10px; bottom: max(10px, env(safe-area-inset-bottom)); width: auto; }
+  .pp-link { grid-template-columns: 40px 1fr; padding: 12px 46px 12px 12px; }
+  .pp-ring { width: 40px; }
+  .pp-t span { display: none; }
+}
