@@ -1,5 +1,7 @@
 # Troro India website
 
+**Live site: [www.troro.in](https://www.troro.in)** · Pebble: `pebble.troro.in` (switched off until the subdomain is set up, see below)
+
 The website for Troro India: paint protection film (PPF) and window film, the Pebble sub-brand, the installer finder and the blog.
 
 It is a fast static site. A small Node script (`build.mjs`, no packages to install) turns the files in `src/`, `data/` and `content/` into plain HTML, CSS and JavaScript in `dist/`. Any web host can serve `dist/`.
